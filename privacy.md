@@ -11,7 +11,7 @@ Meluko is a social alarm clock. This policy explains what information the Meluko
 
 ## Information Meluko processes
 
-When you sign in with Google, Meluko receives and stores the account identifier needed to authenticate you, plus the name, email address, and profile photo that you choose to make available through Google Sign-In. You may also provide a username, bio, and profile image.
+When you sign in with Google, Meluko receives the account identifier needed to authenticate you and may receive your Google name, email address, and profile photo. Meluko stores the identifier, name, and email for your app account. You may also provide a username, bio, and profile image.
 
 To provide the app's core features, Meluko stores your tribe membership, invite codes, shared alarm settings, proposed alarm times and vetoes, wake status, wake times, streaks, ranks, and total wakes. Tribe members can see the profile and wake-status information that is presented within their shared tribe.
 
